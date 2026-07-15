@@ -1,0 +1,547 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shruti Mandwariya — UI/UX Designer</title>
+  <meta name="description" content="Portfolio of Shruti Mandwariya — UI/UX designer crafting intuitive, research-driven digital experiences." />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=Space+Grotesk:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════════
+       CUSTOM CURSOR (signature interactive detail)
+  ════════════════════════════════════════════ -->
+  <!-- Loading screen -->
+  <div class="loader" id="loader" aria-hidden="true">
+    <div class="loader__bar" id="loaderBar"></div>
+    <div class="loader__text" id="loaderText">Loading</div>
+  </div>
+
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-trail" id="cursorTrail"></div>
+
+  <!-- ═══════════════════════════════════════════
+       NAVIGATION
+  ════════════════════════════════════════════ -->
+  <nav class="nav" id="nav">
+    <div class="nav__logo">
+      <span class="nav__initials">SM</span>
+    </div>
+    <div class="nav__links">
+      <a href="#about" class="nav__link" data-text="About">About</a>
+      <a href="#work" class="nav__link" data-text="Work">Work</a>
+      <a href="#skills" class="nav__link" data-text="Skills">Skills</a>
+      <a href="#contact" class="nav__link" data-text="Contact">Contact</a>
+    </div>
+    <div class="nav__status">
+      <span class="nav__dot"></span>
+      <span>Available for work</span>
+    </div>
+  </nav>
+
+  <!-- ═══════════════════════════════════════════
+       HERO / INTRO — Editorial asymmetric layout
+  ════════════════════════════════════════════ -->
+  <section class="hero" id="hero">
+    <!-- Floating background orbs (CSS animated) -->
+    <div class="hero__orb hero__orb--1" aria-hidden="true"></div>
+    <div class="hero__orb hero__orb--2" aria-hidden="true"></div>
+    <div class="hero__orb hero__orb--3" aria-hidden="true"></div>
+    <!-- Large background issue number (editorial detail) -->
+    <div class="hero__issue" aria-hidden="true">№01</div>
+
+    <div class="hero__grid">
+
+      <!-- Left column: name block -->
+      <div class="hero__name-block">
+        <p class="hero__overline">
+          UI/UX Designer &amp; Visual Experience Strategist
+        </p>
+        <h1 class="hero__name">
+          <span class="hero__name-first reveal-text" id="scramble-first">Shruti</span>
+          <em class="hero__name-last reveal-text" id="scramble-last">Mandwariya.</em>
+        </h1>
+      </div>
+
+      <!-- Right column: statement + scroll hint -->
+      <div class="hero__statement-block">
+        <div class="hero__statement-wrap">
+          <p class="hero__statement reveal-up">
+            "Good design doesn't make you think — it makes you feel at home."
+          </p>
+          <div class="hero__meta reveal-up">
+            <span>Based in</span>
+            <!-- REPLACE: your location -->
+            <strong>Mumbai, India</strong>
+          </div>
+        </div>
+        <div class="hero__scroll-hint" aria-hidden="true">
+          <div class="hero__scroll-line"></div>
+          <span>Scroll</span>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Decorative ruled lines (editorial/print feel) -->
+    <div class="hero__ruled-line hero__ruled-line--1" aria-hidden="true"></div>
+    <div class="hero__ruled-line hero__ruled-line--2" aria-hidden="true"></div>
+
+    <!-- Floating year stamp -->
+    <div class="hero__year" aria-hidden="true">2024</div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       ABOUT — Off-grid, overlapping layout
+  ════════════════════════════════════════════ -->
+  <section class="about" id="about">
+
+    <div class="about__label section-label reveal-up">§ About</div>
+
+    <div class="about__grid">
+
+      <!-- Left: large pull-quote word -->
+      <div class="about__accent-word reveal-up" aria-hidden="true">WHO</div>
+
+      <!-- Center: main bio text -->
+      <div class="about__bio reveal-up">
+        <p class="about__bio-lead">
+          Hi — I'm a designer who believes that the best interface is the one that <em>disappears</em>.
+        </p>
+        <p class="about__bio-body">
+          <!-- REPLACE: 2–3 sentences about you -->
+          Currently studying Computer Science at FCRIT (Fr. Conceicao Rodrigues Institute of Technology) with a deep focus on Human-Computer Interaction, I design digital experiences that are intuitive, accessible, and quietly beautiful. My process starts with empathy — I believe you can't design what you haven't understood.
+        </p>
+        <p class="about__bio-body">
+          Right now I'm drawn to the intersection of motion design and accessibility — how animation can guide without distracting, and how visual hierarchy can do the work of ten tooltips. When I'm not in Figma, I'm studying design systems, documenting user journeys, or obsessing over kerning.
+        </p>
+      </div>
+
+      <!-- Right: stats block (editorial sidebar) -->
+        <div class="about__stats reveal-up">
+          <div class="about__stat">
+            <span class="about__stat-num">40+</span>
+            <span class="about__stat-label">User interviews<br/>conducted</span>
+          </div>
+          <div class="about__stat">
+            <span class="about__stat-num">08</span>
+            <span class="about__stat-label">End-to-end<br/>UX case studies</span>
+          </div>
+          <div class="about__stat">
+            <span class="about__stat-num">∞</span>
+            <span class="about__stat-label">Sticky notes<br/>used in research</span>
+          </div>
+        </div>
+
+    </div>
+
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       WORK / PROJECTS — Each project is a distinct "moment"
+  ════════════════════════════════════════════ -->
+  <section class="work" id="work">
+
+    <div class="work__header">
+      <div class="section-label reveal-up">§ Selected Work</div>
+      <p class="work__count reveal-up">— 04 projects</p>
+    </div>
+
+    <!-- Project 01: Full-bleed editorial -->
+    <article class="project project--editorial" id="proj-01" data-index="01">
+      <div class="project__meta">
+        <span class="project__number">01</span>
+        <span class="project__year"><!-- REPLACE: year -->2024</span>
+      </div>
+
+      <div class="project__content">
+        <div class="project__top">
+          <h2 class="project__title reveal-up" data-text="Bloom">
+            Bloom
+          </h2>
+          <div class="project__tags">
+            <span class="tag">UX Research</span>
+            <span class="tag">Figma</span>
+            <span class="tag">Usability Testing</span>
+          </div>
+        </div>
+
+        <div class="project__body">
+          <p class="project__desc reveal-up">
+            <!-- Bloom: Mental wellness app UX redesign -->
+            A mental wellness app redesign — I led end-to-end UX for an existing app whose users were dropping off within the first session. The challenge: make self-care feel effortless, not effortful.
+          </p>
+
+          <!-- Expandable case study -->
+          <div class="project__expand-trigger" id="expand-01" aria-expanded="false" role="button" tabindex="0">
+            <span class="project__expand-text">Read case study</span>
+            <span class="project__expand-icon">+</span>
+          </div>
+
+          <div class="project__case-study" id="case-01" aria-hidden="true">
+            <div class="case-study__grid">
+              <div class="case-study__col">
+                <h3 class="case-study__heading">Discovery</h3>
+                <p>Conducted 12 user interviews and a 50-person survey. Found that 80% of users felt the original onboarding was "overwhelming" and abandoned the app before completing their first check-in.</p>
+              </div>
+              <div class="case-study__col">
+                <h3 class="case-study__heading">Design Process</h3>
+                <p>Created journey maps, affinity diagrams, and 3 rounds of wireframes. Ran A/B tests on onboarding flows. Simplified the entry point from 7 steps to 2, and introduced a progressive disclosure pattern for advanced features.</p>
+              </div>
+              <div class="case-study__col">
+                <h3 class="case-study__heading">Outcome</h3>
+                <p>Onboarding completion rate rose from 34% to 81%. Day-7 retention improved by 47%. The redesigned system was adopted as the design foundation for the next two product cycles.</p>
+              </div>
+            </div>
+            <div class="case-study__links">
+              <a href="#" class="case-link" target="_blank" rel="noopener">View prototype →</a>
+              <a href="#" class="case-link case-link--ghost" target="_blank" rel="noopener">Case study PDF →</a>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Decorative accent block -->
+      <div class="project__accent project__accent--01" aria-hidden="true"></div>
+    </article>
+
+    <!-- Project 02: Narrow column + oversized number -->
+    <article class="project project--narrow" id="proj-02" data-index="02">
+      <div class="project__meta">
+        <span class="project__number">02</span>
+        <span class="project__year"><!-- REPLACE: year -->2023</span>
+      </div>
+
+      <div class="project__content">
+        <div class="project__top">
+          <h2 class="project__title reveal-up" data-text="Wayfind">
+            Wayfind
+          </h2>
+          <div class="project__tags">
+            <span class="tag">Information Architecture</span>
+            <span class="tag">Figma</span>
+            <span class="tag">Prototype Testing</span>
+          </div>
+        </div>
+
+        <div class="project__body">
+          <p class="project__desc reveal-up">
+            <!-- Wayfind: Transit app information architecture overhaul -->
+            A navigation app IA overhaul — transit users in a dense city were consistently getting lost, not because of bad maps, but because of catastrophically disorganised information structure.
+          </p>
+
+          <div class="project__expand-trigger" id="expand-02" aria-expanded="false" role="button" tabindex="0">
+            <span class="project__expand-text">Read case study</span>
+            <span class="project__expand-icon">+</span>
+          </div>
+
+          <div class="project__case-study" id="case-02" aria-hidden="true">
+            <div class="case-study__grid">
+              <div class="case-study__col">
+                <h3 class="case-study__heading">Discovery</h3>
+                <p>Ran card-sorting exercises with 20 participants and tree-testing sessions to diagnose the IA breakdown. Identified 6 navigation paths users expected that simply didn't exist in the current structure.</p>
+              </div>
+              <div class="case-study__col">
+                <h3 class="case-study__heading">Design Process</h3>
+                <p>Rebuilt the IA from scratch using a mental-model-first approach. Created a new taxonomy, redesigned the global nav, and introduced contextual shortcuts — reducing average task completion from 6 taps to 2.</p>
+              </div>
+              <div class="case-study__col">
+                <h3 class="case-study__heading">Outcome</h3>
+                <p>Task success rate went from 52% to 91% in usability testing. Error rate dropped by 68%. Presented findings at a university HCI seminar.</p>
+              </div>
+            </div>
+            <div class="case-study__links">
+              <a href="#" class="case-link" target="_blank" rel="noopener">View prototype →</a>
+              <a href="#" class="case-link case-link--ghost" target="_blank" rel="noopener">Case study PDF →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="project__accent project__accent--02" aria-hidden="true"></div>
+    </article>
+
+    <!-- Project 03: Inverted/dark card moment -->
+    <article class="project project--inverted" id="proj-03" data-index="03">
+      <div class="project__meta">
+        <span class="project__number">03</span>
+        <span class="project__year"><!-- REPLACE -->2023</span>
+      </div>
+
+      <div class="project__content">
+        <div class="project__top">
+          <h2 class="project__title reveal-up" data-text="Trace">
+            Trace
+          </h2>
+          <div class="project__tags">
+            <span class="tag">Design System</span>
+            <span class="tag">Component Library</span>
+            <span class="tag">Accessibility</span>
+          </div>
+        </div>
+
+        <div class="project__body">
+          <p class="project__desc reveal-up">
+            <!-- Trace: Design system for a fintech startup -->
+            A design system built for a fintech startup from the ground up — 0 to 1, covering 80+ components, accessibility guidelines, and a token architecture that made cross-team consistency finally possible.
+          </p>
+
+          <div class="project__expand-trigger" id="expand-03" aria-expanded="false" role="button" tabindex="0">
+            <span class="project__expand-text">Read case study</span>
+            <span class="project__expand-icon">+</span>
+          </div>
+
+          <div class="project__case-study" id="case-03" aria-hidden="true">
+            <div class="case-study__grid">
+              <div class="case-study__col">
+                <h3 class="case-study__heading">Discovery</h3>
+                <p>Audited 4 existing products and found 230+ inconsistent UI patterns across teams. No shared token system, no accessibility baseline, no documentation. Every team was reinventing the wheel.</p>
+              </div>
+              <div class="case-study__col">
+                <h3 class="case-study__heading">Design Process</h3>
+                <p>Defined a token architecture (colour, spacing, typography, motion). Built 80+ Figma components with auto-layout, variants, and WCAG 2.1 AA compliance baked in. Wrote documentation for every component with do/don't guidance.</p>
+              </div>
+              <div class="case-study__col">
+                <h3 class="case-study__heading">Outcome</h3>
+                <p>Design-to-handoff time reduced by 60%. 4 product teams adopted the system within 6 weeks. Zero accessibility audit failures on the first post-launch review.</p>
+              </div>
+            </div>
+            <div class="case-study__links">
+              <a href="#" class="case-link" target="_blank" rel="noopener">View in Figma →</a>
+              <a href="#" class="case-link case-link--ghost" target="_blank" rel="noopener">Documentation →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <!-- Project 04: Horizontal ruled layout -->
+    <article class="project project--ruled" id="proj-04" data-index="04">
+      <div class="project__meta">
+        <span class="project__number">04</span>
+        <span class="project__year"><!-- REPLACE -->2022</span>
+      </div>
+
+      <div class="project__content">
+        <div class="project__top">
+          <h2 class="project__title reveal-up" data-text="Hatch">
+            Hatch
+          </h2>
+          <div class="project__tags">
+            <span class="tag">Mobile UX</span>
+            <span class="tag">User Research</span>
+            <span class="tag">Prototyping</span>
+          </div>
+        </div>
+
+        <div class="project__body">
+          <p class="project__desc reveal-up">
+            <!-- Hatch: Student job-hunting app mobile UX -->
+            A mobile-first job search experience designed specifically for final-year students — existing job platforms were built for experienced professionals, leaving students confused and demotivated.
+          </p>
+
+          <div class="project__expand-trigger" id="expand-04" aria-expanded="false" role="button" tabindex="0">
+            <span class="project__expand-text">Read case study</span>
+            <span class="project__expand-icon">+</span>
+          </div>
+
+          <div class="project__case-study" id="case-04" aria-hidden="true">
+            <div class="case-study__grid">
+              <div class="case-study__col">
+                <h3 class="case-study__heading">Discovery</h3>
+                <p>Interviewed 16 final-year students across 3 colleges. Common theme: they felt "invisible" on platforms designed for 5+ years of experience. The resume-upload-first flow was the biggest abandonment point.</p>
+              </div>
+              <div class="case-study__col">
+                <h3 class="case-study__heading">Design Process</h3>
+                <p>Reframed the entry point around skills and projects, not experience. Built a portfolio-first profile. Introduced a "Starter Roles" filter and a guided application flow with checklists. Prototyped 3 flows and tested with 20 students.</p>
+              </div>
+              <div class="case-study__col">
+                <h3 class="case-study__heading">Outcome</h3>
+                <p>Prototype testing showed 89% task completion on first attempt (vs. 41% on competitor apps). 92% of testers said they felt "confident" applying. Won Best UX Project at FCRIT Design Week 2024.</p>
+              </div>
+            </div>
+            <div class="case-study__links">
+              <a href="#" class="case-link" target="_blank" rel="noopener">View prototype →</a>
+              <a href="#" class="case-link case-link--ghost" target="_blank" rel="noopener">Case study →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </article>
+
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       SKILLS — Editorially typeset, not an icon grid
+  ════════════════════════════════════════════ -->
+  <section class="skills" id="skills">
+
+    <div class="section-label reveal-up">§ Tools &amp; Craft</div>
+
+    <div class="skills__masthead">
+      <p class="skills__intro reveal-up">
+        Design is not just how it looks. Here's my craft and toolkit:
+      </p>
+    </div>
+
+    <div class="skills__grid">
+
+      <!-- Column 1 -->
+      <div class="skills__col reveal-up">
+        <h3 class="skills__col-heading">Design Tools</h3>
+        <ul class="skills__list">
+          <li class="skills__item">Figma <span class="skills__bar"><span class="skills__bar-fill" data-pct="95"></span></span></li>
+          <li class="skills__item">Adobe XD <span class="skills__bar"><span class="skills__bar-fill" data-pct="80"></span></span></li>
+          <li class="skills__item">Illustrator <span class="skills__bar"><span class="skills__bar-fill" data-pct="75"></span></span></li>
+          <li class="skills__item">Photoshop <span class="skills__bar"><span class="skills__bar-fill" data-pct="70"></span></span></li>
+          <li class="skills__item">Principle / Framer <span class="skills__bar"><span class="skills__bar-fill" data-pct="65"></span></span></li>
+        </ul>
+      </div>
+
+      <!-- Column 2 -->
+      <div class="skills__col reveal-up">
+        <h3 class="skills__col-heading">Research &amp; Methods</h3>
+        <ul class="skills__list">
+          <li class="skills__item">User Interviews <span class="skills__bar"><span class="skills__bar-fill" data-pct="92"></span></span></li>
+          <li class="skills__item">Usability Testing <span class="skills__bar"><span class="skills__bar-fill" data-pct="88"></span></span></li>
+          <li class="skills__item">Card Sorting / IA <span class="skills__bar"><span class="skills__bar-fill" data-pct="82"></span></span></li>
+          <li class="skills__item">Journey Mapping <span class="skills__bar"><span class="skills__bar-fill" data-pct="85"></span></span></li>
+          <li class="skills__item">Heuristic Eval. <span class="skills__bar"><span class="skills__bar-fill" data-pct="78"></span></span></li>
+        </ul>
+      </div>
+
+      <!-- Column 3 -->
+      <div class="skills__col reveal-up">
+        <h3 class="skills__col-heading">Craft &amp; Principles</h3>
+        <ul class="skills__list">
+          <li class="skills__item">Design Systems <span class="skills__bar"><span class="skills__bar-fill" data-pct="88"></span></span></li>
+          <li class="skills__item">Interaction Design <span class="skills__bar"><span class="skills__bar-fill" data-pct="90"></span></span></li>
+          <li class="skills__item">Accessibility (WCAG) <span class="skills__bar"><span class="skills__bar-fill" data-pct="80"></span></span></li>
+          <li class="skills__item">Motion &amp; Micro-anim. <span class="skills__bar"><span class="skills__bar-fill" data-pct="75"></span></span></li>
+          <li class="skills__item">Typography / Grid <span class="skills__bar"><span class="skills__bar-fill" data-pct="85"></span></span></li>
+        </ul>
+      </div>
+
+    </div>
+
+    <!-- Currently learning banner (draggable strip — signature interactive) -->
+    <div class="skills__ticker-wrap" aria-label="Currently exploring">
+      <div class="skills__ticker" id="ticker">
+        <span>Currently exploring →</span>
+        <span>Spatial UI &amp; AR design</span>
+        <span>·</span>
+        <span>Voice UX patterns</span>
+        <span>·</span>
+        <span>AI-assisted research</span>
+        <span>·</span>
+        <span>Neurodesign principles</span>
+        <span>·</span>
+        <span>Inclusive design</span>
+        <span>·</span>
+        <!-- Repeat for seamless loop -->
+        <span>Currently exploring →</span>
+        <span>Spatial UI &amp; AR design</span>
+        <span>·</span>
+        <span>Voice UX patterns</span>
+        <span>·</span>
+        <span>AI-assisted research</span>
+        <span>·</span>
+        <span>Neurodesign principles</span>
+        <span>·</span>
+        <span>Inclusive design</span>
+        <span>·</span>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       CONTACT — Oversized editorial treatment
+  ════════════════════════════════════════════ -->
+  <section class="contact" id="contact">
+
+    <div class="section-label reveal-up">§ Let's Talk</div>
+
+    <div class="contact__grid">
+
+      <div class="contact__left">
+        <h2 class="contact__heading reveal-up">
+          Got a vision?<br/>
+          <em>Let's design</em><br/>
+          it together.
+        </h2>
+      </div>
+
+      <div class="contact__right reveal-up">
+        <p class="contact__body">
+          I'm open to UX internships, freelance design work, and collaborative projects. If you're building something that puts people first, I'd love to talk.
+        </p>
+
+        <a href="mailto:your@email.com" class="contact__email" id="email-link">
+          <!-- REPLACE: your email -->
+          your@email.com
+          <span class="contact__email-arrow">→</span>
+        </a>
+
+        <div class="contact__socials">
+          <!-- REPLACE: your actual links -->
+          <a href="https://behance.net/yourusername" class="social-link" target="_blank" rel="noopener" id="social-behance">
+            Behance
+          </a>
+          <a href="https://dribbble.com/yourusername" class="social-link" target="_blank" rel="noopener" id="social-dribbble">
+            Dribbble
+          </a>
+          <a href="https://linkedin.com/in/yourprofile" class="social-link" target="_blank" rel="noopener" id="social-linkedin">
+            LinkedIn
+          </a>
+          <a href="https://twitter.com/yourhandle" class="social-link" target="_blank" rel="noopener" id="social-twitter">
+            Twitter
+          </a>
+          <!-- REPLACE: add/remove as needed -->
+          <a href="/resume.pdf" class="social-link" target="_blank" rel="noopener" id="social-resume">
+            Résumé ↓
+          </a>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Easter egg: Konami-code triggered message -->
+    <div class="easter-egg" id="easterEgg" aria-hidden="true">
+      <div class="easter-egg__inner">
+        <span>🎉</span>
+        <p>You found the easter egg. I like you already.</p>
+        <button class="easter-egg__close" id="eggClose">Close ×</button>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       FOOTER
+  ════════════════════════════════════════════ -->
+  <footer class="footer">
+    <div class="footer__left">
+      <!-- REPLACE: your name -->
+      © 2024 Shruti Mandwariya
+    </div>
+    <div class="footer__center">
+      Designed &amp; built with intention.
+    </div>
+    <div class="footer__right">
+      <!-- REPLACE: your time zone -->
+      Mumbai, IST
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
