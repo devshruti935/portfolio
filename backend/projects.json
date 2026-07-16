@@ -1,0 +1,74 @@
+[
+  {
+    "id": "proj-01",
+    "number": "01",
+    "year": "2024",
+    "title": "Bloom",
+    "tags": ["UX Research", "Figma", "Usability Testing"],
+    "desc": "A mental wellness app redesign — I led end-to-end UX for an existing app whose users were dropping off within the first session. The challenge: make self-care feel effortless, not effortful.",
+    "theme": "editorial",
+    "caseStudy": {
+      "discovery": "Conducted 12 user interviews and a 50-person survey. Found that 80% of users felt the original onboarding was \"overwhelming\" and abandoned the app before completing their first check-in.",
+      "designProcess": "Created journey maps, affinity diagrams, and 3 rounds of wireframes. Ran A/B tests on onboarding flows. Simplified the entry point from 7 steps to 2, and introduced a progressive disclosure pattern for advanced features.",
+      "outcome": "Onboarding completion rate rose from 34% to 81%. Day-7 retention improved by 47%. The redesigned system was adopted as the design foundation for the next two product cycles.",
+      "links": [
+        {"label": "View prototype →", "url": "#"},
+        {"label": "Case study PDF →", "url": "#", "ghost": true}
+      ]
+    }
+  },
+  {
+    "id": "proj-02",
+    "number": "02",
+    "year": "2023",
+    "title": "Wayfind",
+    "tags": ["Information Architecture", "Figma", "Prototype Testing"],
+    "desc": "A navigation app IA overhaul — transit users in a dense city were consistently getting lost, not because of bad maps, but because of catastrophically disorganised information structure.",
+    "theme": "narrow",
+    "caseStudy": {
+      "discovery": "Ran card-sorting exercises with 20 participants and tree-testing sessions to diagnose the IA breakdown. Identified 6 navigation paths users expected that simply didn't exist in the current structure.",
+      "designProcess": "Rebuilt the IA from scratch using a mental-model-first approach. Created a new taxonomy, redesigned the global nav, and introduced contextual shortcuts — reducing average task completion from 6 taps to 2.",
+      "outcome": "Task success rate went from 52% to 91% in usability testing. Error rate dropped by 68%. Presented findings at a university HCI seminar.",
+      "links": [
+        {"label": "View prototype →", "url": "#"},
+        {"label": "Case study PDF →", "url": "#", "ghost": true}
+      ]
+    }
+  },
+  {
+    "id": "proj-03",
+    "number": "03",
+    "year": "2023",
+    "title": "Trace",
+    "tags": ["Design System", "Component Library", "Accessibility"],
+    "desc": "A design system built for a fintech startup from the ground up — 0 to 1, covering 80+ components, accessibility guidelines, and a token architecture that made cross-team consistency finally possible.",
+    "theme": "inverted",
+    "caseStudy": {
+      "discovery": "Audited 4 existing products and found 230+ inconsistent UI patterns across teams. No shared token system, no accessibility baseline, no documentation. Every team was reinventing the wheel.",
+      "designProcess": "Defined a token architecture (colour, spacing, typography, motion). Built 80+ Figma components with auto-layout, variants, and WCAG 2.1 AA compliance baked in. Wrote documentation for every component with do/don't guidance.",
+      "outcome": "Design-to-handoff time reduced by 60%. 4 product teams adopted the system within 6 weeks. Zero accessibility audit failures on the first post-launch review.",
+      "links": [
+        {"label": "View in Figma →", "url": "#"},
+        {"label": "Documentation →", "url": "#", "ghost": true}
+      ]
+    }
+  },
+  {
+    "id": "proj-04",
+    "number": "04",
+    "year": "2022",
+    "title": "Hatch",
+    "tags": ["Mobile UX", "User Research", "Prototyping"],
+    "desc": "A mobile-first job search experience designed specifically for final-year students — existing job platforms were built for experienced professionals, leaving students confused and demotivated.",
+    "theme": "ruled",
+    "caseStudy": {
+      "discovery": "Interviewed 16 final-year students across 3 colleges. Common theme: they felt \"invisible\" on platforms designed for 5+ years of experience. The resume-upload-first flow was the biggest abandonment point.",
+      "designProcess": "Reframed the entry point around skills and projects, not experience. Built a portfolio-first profile. Introduced a \"Starter Roles\" filter and a guided application flow with checklists. Prototyped 3 flows and tested with 20 students.",
+      "outcome": "Prototype testing showed 89% task completion on first attempt (vs. 41% on competitor apps). 92% of testers said they felt \"confident\" applying. Won Best UX Project at FCRIT Design Week 2024.",
+      "links": [
+        {"label": "View prototype →", "url": "#"},
+        {"label": "Case study →", "url": "#", "ghost": true}
+      ]
+    }
+  }
+]
